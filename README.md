@@ -1,16 +1,19 @@
-## Hi there 👋
+ 👋 Hi, I'm Eli
 
-<!--
-**Elisecurity/Elisecurity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a security researcher focused on ethical vulnerability research and responsible disclosure.
 
-Here are some ideas to get you started:
+ 🔍 Interests
+- Authentication & authorization
+- Business logic vulnerabilities
+- API & GraphQL security
+- Privilege escalation & access control
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🧠 Approach
+I focus on understanding how systems work end-to-end, validating real impact, and reporting issues responsibly within scope.
+
+ 🤝 Collaboration
+Open to collaboration on scoped programs and research focused on high-impact security issues.
+
+ 📫 Find me
+- HackerOne: https://hackerone.com/eliisaboy?type=user
+- X (Twitter): https://x.com/Eli_auth
